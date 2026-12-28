@@ -1,0 +1,37 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and local environment files
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+!.env.example
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large/raw dataset artifacts (keep the selected 100,000-event CSV tracked)
+/data/rba-dataset.csv
+/data/*_raw.csv
+/data/*_full.csv
+/data/*.csv.gz
+/data/*.parquet
+/data/*.arrow
+
+# Generated local database files
+/database/*.db
+/database/*.sqlite
+/database/*.sqlite3
